@@ -10,3 +10,12 @@ I couldn't get the Arduino to emulate a mouse, so instead, I cannibalized a PS/2
 If you'd rather have serial mouse input, I have found that [USB-Mouse-to-Serial](https://github.com/mborjesson/USB-Mouse-to-Serial) works very well.
 
 So this is about $20 worth of parts not including the Raspberry Pi. If you are very frugal this is probably the cheapest way to connect nested USB inputs to a vintage machine.
+
+
+![IMG_0727](https://github.com/user-attachments/assets/6c809f1b-10ad-425b-82df-9c794abf87b4)
+Keyboard-driving Arduino on the left with pins 2 and 3 driving PS/2 data. Raspberry Pi, hub pictured. Mouse-driving electronics in a little box behind the hub.
+
+![IMG_0724](https://github.com/user-attachments/assets/0e410129-f3f7-4256-b24a-2940135b6fa7)
+
+![IMG_0725](https://github.com/user-attachments/assets/69a5164f-47f9-45dd-82fb-cf418f804e64)
+Mouse-driving Arduino soldered to the zombie mouse's encoders and clickers.
